@@ -1,0 +1,87 @@
+\documentclass[a4paper,11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[margin=2cm]{geometry}
+\usepackage[table]{xcolor}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{enumitem}
+
+\definecolor{forza}{RGB}{220,240,222}
+\definecolor{debolezza}{RGB}{252,232,205}
+\definecolor{opportunita}{RGB}{214,232,250}
+\definecolor{minaccia}{RGB}{250,215,215}
+
+\setlist[itemize]{leftmargin=1.2em, itemsep=2pt, topsep=2pt}
+\renewcommand{\arraystretch}{1.3}
+\setlength{\parindent}{0pt}
+
+\begin{document}
+
+\begin{center}
+{\LARGE\bfseries Analisi SWOT}\\[4pt]
+{\large Progetto Risparmio}
+\end{center}
+
+\vspace{0.5cm}
+
+\textbf{Progetto Risparmio} è un'applicazione che permette di cercare e confrontare le offerte sui prodotti e di vedere come cambiano i prezzi nel tempo. L'analisi SWOT valuta i punti di forza e di debolezza del progetto (aspetti interni) e le opportunità e le minacce del contesto in cui si inserisce (aspetti esterni).
+
+\vspace{0.5cm}
+
+\noindent
+\begin{tabularx}{\textwidth}{|>{\centering\arraybackslash}p{2.2cm}|X|X|}
+\hline
+& \centering\textbf{Aspetti positivi} & \centering\arraybackslash\textbf{Aspetti negativi} \\
+\hline
+\centering\textbf{Interni}
+&
+\cellcolor{forza}
+\textbf{Punti di forza (Strengths)}
+\begin{itemize}
+  \item Idea semplice e utile a tutti
+  \item Lo storico dei prezzi la distingue dalle altre app
+  \item Progettazione ordinata: casi d'uso, classi ed ER sono coerenti tra loro
+  \item Funzioni chiare: ricerca, filtro per marca, ordinamento per prezzo
+\end{itemize}
+&
+\cellcolor{debolezza}
+\textbf{Debolezze (Weaknesses)}
+\begin{itemize}
+  \item Un solo sviluppatore e poco tempo a disposizione
+  \item Tecnologie (linguaggio, database) non ancora scelte
+  \item Serve qualcuno che inserisca e aggiorni le offerte
+  \item Per ora esiste solo la fase di progettazione
+\end{itemize}
+\\
+\hline
+\centering\textbf{Esterni}
+&
+\cellcolor{opportunita}
+\textbf{Opportunità (Opportunities)}
+\begin{itemize}
+  \item Molte persone vogliono risparmiare
+  \item Possibili avvisi quando il prezzo di un prodotto scende
+  \item Possibile mappa delle offerte vicine grazie al GPS
+  \item Possibilità di aggiungere nuove categorie e nuove marche
+\end{itemize}
+&
+\cellcolor{minaccia}
+\textbf{Minacce (Threats)}
+\begin{itemize}
+  \item Esistono già app di volantini e comparatori di prezzi
+  \item Le offerte scadono, quindi i dati invecchiano in fretta
+  \item La posizione dell'utente è un dato personale da proteggere
+  \item Gli utenti potrebbero smettere di usarla se è poco aggiornata
+\end{itemize}
+\\
+\hline
+\end{tabularx}
+
+\vspace{0.8cm}
+
+\section*{Conclusione}
+
+Il progetto parte da un'idea chiara e da una buona base di progettazione. Il punto debole principale è l'origine dei dati sulle offerte: per essere utile, l'app dovrà avere offerte sempre aggiornate. Le opportunità più interessanti da sviluppare in futuro sono gli avvisi sul calo dei prezzi e la mappa delle offerte vicine.
+
+\end{document}
